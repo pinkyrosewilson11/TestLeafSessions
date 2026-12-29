@@ -27,7 +27,8 @@ console.log(await page.title());
 
 
 test.only("launch the browser using the page fixture", async({page})=>{
-
+// playwright provides built-in fixture called page, page represents the browser tab.
+// playwright automatically creates browser context and page 
 await page.goto("https://www.google.com/");
 const url= page.url();
 const title= await page.title();
